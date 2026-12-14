@@ -62,6 +62,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [NovaModuleTools](https://github.com/stiwicourage/NovaModuleTools#readme) - Scaffolds, builds, tests, versions, and publishes PowerShell modules using a shared project configuration.
 - [Plaster](https://github.com/PowerShellOrg/Plaster#readme) - Scaffolds new PowerShell modules, scripts, and files from templates.
 - [PowerShellBuild](https://github.com/psake/PowerShellBuild#readme) - Common build, test, and packaging tasks for PowerShell module projects.
+- [PS-TaskFile](https://github.com/rabitarochan/PS-TaskFile#readme) - Runs Taskfile-format task definitions natively in PowerShell, including dynamic variables and conditions.
 - [psake](https://github.com/psake/psake#readme) - Build automation tool for defining and running build tasks in PowerShell.
 - [PSDeploy](https://github.com/RamblingCookieMonster/PSDeploy#readme) - Defines and runs simple, declarative PowerShell-based deployments.
 - [PSModuleDevelopment](https://github.com/PowershellFrameworkCollective/PSModuleDevelopment/tree/master#readme) - Templating engine for scaffolding new PowerShell projects, plus tools for organizing script files and fixing encodings and parameter blocks.
@@ -80,6 +81,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Graphical](https://github.com/PrateekKumarSingh/graphical#readme) - Plots scatter, bar, and line graphs directly in the console.
 - [Irregular](https://github.com/StartAutomating/Irregular#readme) - Provides a library of named, documented regular expression patterns, and helpers for building your own.
 - [PoshColor](https://github.com/JustABearOz/PoshColor#readme) - Colorizes the output of common commands with support for custom themes.
+- [PsdUtil](https://github.com/nikita-edel/PsdUtil#readme) - Reads, writes, merges, and validates PowerShell data files (.psd1) with references, includes, conditions, and schemas, without running code from the file.
 - [psedit](https://github.com/ironmansoftware/psedit#readme) - Terminal-based text editor for PowerShell, including syntax highlighting for PowerShell, JSON, YAML, XML and Markdown.
 - [PSGalleryExplorer](https://github.com/techthoughts2/PSGalleryExplorer#readme) - Searches, explores, and discovers modules on the PowerShell Gallery.
 - [ps-menu](https://github.com/chrisseroka/ps-menu#readme) - Renders simple interactive menus in the console.
@@ -107,6 +109,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Microsoft.PowerShell.SecretStore](https://github.com/PowerShell/SecretStore#readme) - Local, encrypted secret vault extension for SecretManagement.
 - [Obol](https://github.com/jborean93/PowerShell-Obol#readme) - Runs an in-process Kerberos KDC, based on Kerberos.NET, for testing Kerberos clients and services without a domain controller.
 - [OpenAuthenticode](https://github.com/jborean93/PowerShell-OpenAuthenticode#readme) - Cross-platform implementation of Authenticode for code signing and verification.
+- [Posh-MSAL](https://github.com/MS-LUF/Posh-MSAL#readme) - Wraps MSAL.NET to acquire Microsoft Entra ID tokens in public and sovereign clouds.
 - [PowerSTIG](https://github.com/microsoft/PowerStig#readme) - Applies and audits DISA Security Technical Implementation Guide (STIG) settings using Desired State Configuration.
 - [PSAuthClient](https://github.com/alflokken/PSAuthClient#readme) - Performs OAuth2.0 and OpenID Connect (OIDC) authentication flows, including JWT decoding and signature validation.
 - [psPAS](https://github.com/pspete/psPAS#readme) - Manages accounts, safes, users, and sessions through the Idira (CyberArk) Privileged Access Security REST API.
@@ -191,6 +194,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [GPOTools](https://github.com/FriedrichWeinmann/GPOTools/tree/master#readme) - Migrates Group Policy Objects between domains, preserving WMI filters, links, and permissions that built-in backup/restore tools drop.
 - [GPOZaurr](https://github.com/EvotecIT/GPOZaurr#readme) - GPO Policy Eater finds and fixes common Group Policy misconfigurations.
 - [kbupdate](https://github.com/potatoqualitee/kbupdate#readme) - Views, saves, installs, and uninstalls Windows update packages.
+- [OrphanedSid](https://github.com/fadwen/OrphanedSid#readme) - Finds orphaned SIDs in Active Directory ACLs, removes them with a backup of each ACL touched, and restores ACLs from that backup.
 - [PasswordSolution](https://github.com/EvotecIT/PasswordSolution#readme) - Sends customizable password-expiry notifications and reports on password quality across an Active Directory environment.
 - [PSOpenAD](https://github.com/jborean93/PSOpenAD#readme) - Cross-platform alternative to the Microsoft Active Directory module.
 - [PSPKI](https://github.com/Crypt32/PSPKI#readme) - Manages Active Directory Certificate Services and X.509 certificates.
@@ -202,6 +206,8 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 
 - [DnsClientX](https://github.com/EvotecIT/DnsClientX#readme) - Resolves DNS queries over UDP, TLS, and HTTPS against multiple public DNS providers.
 - [F5-LTM](https://github.com/joel74/POSH-LTM-Rest#readme) - Queries and configures F5 BIG-IP LTM devices via the F5 REST API.
+- [GetNetTcpProcess](https://github.com/joeb1kenobe/GetNetTcpProcess#readme) - Returns PowerShell objects showing which process owns each TCP connection, like netstat -ano, with optional parent process and command line.
+- [GSAClientDiagnosticsToolkit](https://github.com/michaelmsonne/GSAClientDiagnosticsToolkit#readme) - Diagnoses the Microsoft Entra Global Secure Access Windows client, checking services, forwarding profile, DNS, TLS connectivity, proxy, and device and certificate status.
 - [Posh-SSH](https://github.com/darkoperator/Posh-SSH#readme) - Creates SSH and SCP sessions to run commands and transfer files on remote hosts.
 - [PSDiscoveryProtocol](https://github.com/lahell/PSDiscoveryProtocol#readme) - Captures and parses CDP and LLDP packets to discover neighbouring network devices.
 - [Subnet](https://github.com/markwragg/PowerShell-Subnet#readme) - Performs subnet calculations such as CIDR conversion, host ranges, and address overlap checks.
@@ -287,6 +293,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 ## Learning
 
 - [PSKoans](https://github.com/PowerShellOrg/PSKoans#readme) - Teaches the PowerShell language through a series of Pester-based coding exercises.
+- [rePS](https://github.com/jorgeasaurus/rePS#readme) - Serves random PowerShell practice exercises that you solve in your editor and check with Pester.
 - [Tiny-PowerShell-Projects](https://github.com/dfinke/Tiny-PowerShell-Projects#readme) - Teaches PowerShell through test-driven development of small games and puzzles.
 - [tiPS](https://github.com/deadlydog/PowerShell.tiPS#readme) - Delivers PowerShell tips and tricks directly to your terminal on a schedule.
 
