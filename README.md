@@ -110,6 +110,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Obol](https://github.com/jborean93/PowerShell-Obol#readme) - Runs an in-process Kerberos KDC, based on Kerberos.NET, for testing Kerberos clients and services without a domain controller.
 - [OpenAuthenticode](https://github.com/jborean93/PowerShell-OpenAuthenticode#readme) - Cross-platform implementation of Authenticode for code signing and verification.
 - [Posh-MSAL](https://github.com/MS-LUF/Posh-MSAL#readme) - Wraps MSAL.NET to acquire Microsoft Entra ID tokens in public and sovereign clouds.
+- [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) - Protect proprietary module logic before publishing to Gallery or customers (VM + string encryption).
 - [PowerSTIG](https://github.com/microsoft/PowerStig#readme) - Applies and audits DISA Security Technical Implementation Guide (STIG) settings using Desired State Configuration.
 - [PSAuthClient](https://github.com/alflokken/PSAuthClient#readme) - Performs OAuth2.0 and OpenID Connect (OIDC) authentication flows, including JWT decoding and signature validation.
 - [psPAS](https://github.com/pspete/psPAS#readme) - Manages accounts, safes, users, and sessions through the Idira (CyberArk) Privileged Access Security REST API.
